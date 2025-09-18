@@ -1,0 +1,144 @@
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - grafika\zajecia\zajecia\bin\Debug\net8.0-windows\zajecia.exe
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - grafika\zajecia\zajecia\bin\Debug\net8.0-windows\zajecia.deps.json
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - grafika\zajecia\zajecia\bin\Debug\net8.0-windows\zajecia.runtimeconfig.json
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - grafika\zajecia\zajecia\bin\Debug\net8.0-windows\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - grafika\zajecia\zajecia\bin\Debug\net8.0-windows\zajecia.pdb
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - grafika\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.Form1.resources
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - grafika\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.csproj.GenerateResource.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - grafika\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.GeneratedMSBuildEditorConfig.editorconfig
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - grafika\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.AssemblyInfoInputs.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - grafika\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.AssemblyInfo.cs
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - grafika\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.csproj.CoreCompileInputs.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - grafika\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - grafika\zajecia\zajecia\obj\Debug\net8.0-windows\refint\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - grafika\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.pdb
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - grafika\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.genruntimeconfig.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - grafika\zajecia\zajecia\obj\Debug\net8.0-windows\ref\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - kulki\zajecia\zajecia\bin\Debug\net8.0-windows\zajecia.exe
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - kulki\zajecia\zajecia\bin\Debug\net8.0-windows\zajecia.deps.json
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - kulki\zajecia\zajecia\bin\Debug\net8.0-windows\zajecia.runtimeconfig.json
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - kulki\zajecia\zajecia\bin\Debug\net8.0-windows\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - kulki\zajecia\zajecia\bin\Debug\net8.0-windows\zajecia.pdb
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - kulki\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.Form1.resources
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - kulki\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.csproj.GenerateResource.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - kulki\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.GeneratedMSBuildEditorConfig.editorconfig
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - kulki\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.AssemblyInfoInputs.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - kulki\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.AssemblyInfo.cs
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - kulki\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.csproj.CoreCompileInputs.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - kulki\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - kulki\zajecia\zajecia\obj\Debug\net8.0-windows\refint\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - kulki\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.pdb
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - kulki\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.genruntimeconfig.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.04.29 - kulki\zajecia\zajecia\obj\Debug\net8.0-windows\ref\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06\zajecia\zajecia\bin\Debug\net8.0-windows\zajecia.exe
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06\zajecia\zajecia\bin\Debug\net8.0-windows\zajecia.deps.json
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06\zajecia\zajecia\bin\Debug\net8.0-windows\zajecia.runtimeconfig.json
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06\zajecia\zajecia\bin\Debug\net8.0-windows\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06\zajecia\zajecia\bin\Debug\net8.0-windows\zajecia.pdb
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.Form1.resources
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.csproj.GenerateResource.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.GeneratedMSBuildEditorConfig.editorconfig
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.AssemblyInfoInputs.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.AssemblyInfo.cs
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.csproj.CoreCompileInputs.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06\zajecia\zajecia\obj\Debug\net8.0-windows\refint\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.pdb
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.genruntimeconfig.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06\zajecia\zajecia\obj\Debug\net8.0-windows\ref\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06 - dodanie inteerfejsu i guzikow do kulek\zajecia\zajecia\bin\Debug\net8.0-windows\zajecia.exe
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06 - dodanie inteerfejsu i guzikow do kulek\zajecia\zajecia\bin\Debug\net8.0-windows\zajecia.deps.json
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06 - dodanie inteerfejsu i guzikow do kulek\zajecia\zajecia\bin\Debug\net8.0-windows\zajecia.runtimeconfig.json
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06 - dodanie inteerfejsu i guzikow do kulek\zajecia\zajecia\bin\Debug\net8.0-windows\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06 - dodanie inteerfejsu i guzikow do kulek\zajecia\zajecia\bin\Debug\net8.0-windows\zajecia.pdb
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06 - dodanie inteerfejsu i guzikow do kulek\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.Form1.resources
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06 - dodanie inteerfejsu i guzikow do kulek\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.csproj.GenerateResource.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06 - dodanie inteerfejsu i guzikow do kulek\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.GeneratedMSBuildEditorConfig.editorconfig
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06 - dodanie inteerfejsu i guzikow do kulek\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.AssemblyInfoInputs.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06 - dodanie inteerfejsu i guzikow do kulek\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.AssemblyInfo.cs
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06 - dodanie inteerfejsu i guzikow do kulek\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.csproj.CoreCompileInputs.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06 - dodanie inteerfejsu i guzikow do kulek\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06 - dodanie inteerfejsu i guzikow do kulek\zajecia\zajecia\obj\Debug\net8.0-windows\refint\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06 - dodanie inteerfejsu i guzikow do kulek\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.pdb
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06 - dodanie inteerfejsu i guzikow do kulek\zajecia\zajecia\obj\Debug\net8.0-windows\zajecia.genruntimeconfig.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.05.06 - dodanie inteerfejsu i guzikow do kulek\zajecia\zajecia\obj\Debug\net8.0-windows\ref\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.05.13\zajecia\bin\Debug\net8.0-windows\zajecia.exe
+D:\studia\drugi rok\semestr II\probiekt\2025.05.13\zajecia\bin\Debug\net8.0-windows\zajecia.deps.json
+D:\studia\drugi rok\semestr II\probiekt\2025.05.13\zajecia\bin\Debug\net8.0-windows\zajecia.runtimeconfig.json
+D:\studia\drugi rok\semestr II\probiekt\2025.05.13\zajecia\bin\Debug\net8.0-windows\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.05.13\zajecia\bin\Debug\net8.0-windows\zajecia.pdb
+D:\studia\drugi rok\semestr II\probiekt\2025.05.13\zajecia\obj\Debug\net8.0-windows\zajecia.Form1.resources
+D:\studia\drugi rok\semestr II\probiekt\2025.05.13\zajecia\obj\Debug\net8.0-windows\zajecia.csproj.GenerateResource.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.05.13\zajecia\obj\Debug\net8.0-windows\zajecia.GeneratedMSBuildEditorConfig.editorconfig
+D:\studia\drugi rok\semestr II\probiekt\2025.05.13\zajecia\obj\Debug\net8.0-windows\zajecia.AssemblyInfoInputs.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.05.13\zajecia\obj\Debug\net8.0-windows\zajecia.AssemblyInfo.cs
+D:\studia\drugi rok\semestr II\probiekt\2025.05.13\zajecia\obj\Debug\net8.0-windows\zajecia.csproj.CoreCompileInputs.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.05.13\zajecia\obj\Debug\net8.0-windows\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.05.13\zajecia\obj\Debug\net8.0-windows\refint\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.05.13\zajecia\obj\Debug\net8.0-windows\zajecia.pdb
+D:\studia\drugi rok\semestr II\probiekt\2025.05.13\zajecia\obj\Debug\net8.0-windows\zajecia.genruntimeconfig.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.05.13\zajecia\obj\Debug\net8.0-windows\ref\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.05.20 - projekty podane\zajecia\bin\Debug\net8.0-windows\zajecia.exe
+D:\studia\drugi rok\semestr II\probiekt\2025.05.20 - projekty podane\zajecia\bin\Debug\net8.0-windows\zajecia.deps.json
+D:\studia\drugi rok\semestr II\probiekt\2025.05.20 - projekty podane\zajecia\bin\Debug\net8.0-windows\zajecia.runtimeconfig.json
+D:\studia\drugi rok\semestr II\probiekt\2025.05.20 - projekty podane\zajecia\bin\Debug\net8.0-windows\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.05.20 - projekty podane\zajecia\bin\Debug\net8.0-windows\zajecia.pdb
+D:\studia\drugi rok\semestr II\probiekt\2025.05.20 - projekty podane\zajecia\obj\Debug\net8.0-windows\zajecia.Form1.resources
+D:\studia\drugi rok\semestr II\probiekt\2025.05.20 - projekty podane\zajecia\obj\Debug\net8.0-windows\zajecia.csproj.GenerateResource.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.05.20 - projekty podane\zajecia\obj\Debug\net8.0-windows\zajecia.GeneratedMSBuildEditorConfig.editorconfig
+D:\studia\drugi rok\semestr II\probiekt\2025.05.20 - projekty podane\zajecia\obj\Debug\net8.0-windows\zajecia.AssemblyInfoInputs.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.05.20 - projekty podane\zajecia\obj\Debug\net8.0-windows\zajecia.AssemblyInfo.cs
+D:\studia\drugi rok\semestr II\probiekt\2025.05.20 - projekty podane\zajecia\obj\Debug\net8.0-windows\zajecia.csproj.CoreCompileInputs.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.05.20 - projekty podane\zajecia\obj\Debug\net8.0-windows\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.05.20 - projekty podane\zajecia\obj\Debug\net8.0-windows\refint\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.05.20 - projekty podane\zajecia\obj\Debug\net8.0-windows\zajecia.pdb
+D:\studia\drugi rok\semestr II\probiekt\2025.05.20 - projekty podane\zajecia\obj\Debug\net8.0-windows\zajecia.genruntimeconfig.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.05.20 - projekty podane\zajecia\obj\Debug\net8.0-windows\ref\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.05.27 - animacja\zajecia\bin\Debug\net8.0-windows\zajecia.exe
+D:\studia\drugi rok\semestr II\probiekt\2025.05.27 - animacja\zajecia\bin\Debug\net8.0-windows\zajecia.deps.json
+D:\studia\drugi rok\semestr II\probiekt\2025.05.27 - animacja\zajecia\bin\Debug\net8.0-windows\zajecia.runtimeconfig.json
+D:\studia\drugi rok\semestr II\probiekt\2025.05.27 - animacja\zajecia\bin\Debug\net8.0-windows\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.05.27 - animacja\zajecia\bin\Debug\net8.0-windows\zajecia.pdb
+D:\studia\drugi rok\semestr II\probiekt\2025.05.27 - animacja\zajecia\obj\Debug\net8.0-windows\zajecia.Form1.resources
+D:\studia\drugi rok\semestr II\probiekt\2025.05.27 - animacja\zajecia\obj\Debug\net8.0-windows\zajecia.csproj.GenerateResource.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.05.27 - animacja\zajecia\obj\Debug\net8.0-windows\zajecia.GeneratedMSBuildEditorConfig.editorconfig
+D:\studia\drugi rok\semestr II\probiekt\2025.05.27 - animacja\zajecia\obj\Debug\net8.0-windows\zajecia.AssemblyInfoInputs.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.05.27 - animacja\zajecia\obj\Debug\net8.0-windows\zajecia.AssemblyInfo.cs
+D:\studia\drugi rok\semestr II\probiekt\2025.05.27 - animacja\zajecia\obj\Debug\net8.0-windows\zajecia.csproj.CoreCompileInputs.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.05.27 - animacja\zajecia\obj\Debug\net8.0-windows\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.05.27 - animacja\zajecia\obj\Debug\net8.0-windows\refint\zajecia.dll
+D:\studia\drugi rok\semestr II\probiekt\2025.05.27 - animacja\zajecia\obj\Debug\net8.0-windows\zajecia.pdb
+D:\studia\drugi rok\semestr II\probiekt\2025.05.27 - animacja\zajecia\obj\Debug\net8.0-windows\zajecia.genruntimeconfig.cache
+D:\studia\drugi rok\semestr II\probiekt\2025.05.27 - animacja\zajecia\obj\Debug\net8.0-windows\ref\zajecia.dll
+D:\!MOJE projekty na GITHUB\kulki - animacja\zajecia\bin\Debug\net8.0-windows\zajecia.exe
+D:\!MOJE projekty na GITHUB\kulki - animacja\zajecia\bin\Debug\net8.0-windows\zajecia.deps.json
+D:\!MOJE projekty na GITHUB\kulki - animacja\zajecia\bin\Debug\net8.0-windows\zajecia.runtimeconfig.json
+D:\!MOJE projekty na GITHUB\kulki - animacja\zajecia\bin\Debug\net8.0-windows\zajecia.dll
+D:\!MOJE projekty na GITHUB\kulki - animacja\zajecia\bin\Debug\net8.0-windows\zajecia.pdb
+D:\!MOJE projekty na GITHUB\kulki - animacja\zajecia\obj\Debug\net8.0-windows\zajecia.Form1.resources
+D:\!MOJE projekty na GITHUB\kulki - animacja\zajecia\obj\Debug\net8.0-windows\zajecia.csproj.GenerateResource.cache
+D:\!MOJE projekty na GITHUB\kulki - animacja\zajecia\obj\Debug\net8.0-windows\zajecia.GeneratedMSBuildEditorConfig.editorconfig
+D:\!MOJE projekty na GITHUB\kulki - animacja\zajecia\obj\Debug\net8.0-windows\zajecia.AssemblyInfoInputs.cache
+D:\!MOJE projekty na GITHUB\kulki - animacja\zajecia\obj\Debug\net8.0-windows\zajecia.AssemblyInfo.cs
+D:\!MOJE projekty na GITHUB\kulki - animacja\zajecia\obj\Debug\net8.0-windows\zajecia.csproj.CoreCompileInputs.cache
+D:\!MOJE projekty na GITHUB\kulki - animacja\zajecia\obj\Debug\net8.0-windows\zajecia.dll
+D:\!MOJE projekty na GITHUB\kulki - animacja\zajecia\obj\Debug\net8.0-windows\refint\zajecia.dll
+D:\!MOJE projekty na GITHUB\kulki - animacja\zajecia\obj\Debug\net8.0-windows\zajecia.pdb
+D:\!MOJE projekty na GITHUB\kulki - animacja\zajecia\obj\Debug\net8.0-windows\zajecia.genruntimeconfig.cache
+D:\!MOJE projekty na GITHUB\kulki - animacja\zajecia\obj\Debug\net8.0-windows\ref\zajecia.dll
+D:\!MOJE projekty na GITHUB\kulki - animacja\animacja-kod\zajecia\bin\Debug\net8.0-windows\zajecia.exe
+D:\!MOJE projekty na GITHUB\kulki - animacja\animacja-kod\zajecia\bin\Debug\net8.0-windows\zajecia.deps.json
+D:\!MOJE projekty na GITHUB\kulki - animacja\animacja-kod\zajecia\bin\Debug\net8.0-windows\zajecia.runtimeconfig.json
+D:\!MOJE projekty na GITHUB\kulki - animacja\animacja-kod\zajecia\bin\Debug\net8.0-windows\zajecia.dll
+D:\!MOJE projekty na GITHUB\kulki - animacja\animacja-kod\zajecia\bin\Debug\net8.0-windows\zajecia.pdb
+D:\!MOJE projekty na GITHUB\kulki - animacja\animacja-kod\zajecia\obj\Debug\net8.0-windows\zajecia.Form1.resources
+D:\!MOJE projekty na GITHUB\kulki - animacja\animacja-kod\zajecia\obj\Debug\net8.0-windows\zajecia.csproj.GenerateResource.cache
+D:\!MOJE projekty na GITHUB\kulki - animacja\animacja-kod\zajecia\obj\Debug\net8.0-windows\zajecia.GeneratedMSBuildEditorConfig.editorconfig
+D:\!MOJE projekty na GITHUB\kulki - animacja\animacja-kod\zajecia\obj\Debug\net8.0-windows\zajecia.AssemblyInfoInputs.cache
+D:\!MOJE projekty na GITHUB\kulki - animacja\animacja-kod\zajecia\obj\Debug\net8.0-windows\zajecia.AssemblyInfo.cs
+D:\!MOJE projekty na GITHUB\kulki - animacja\animacja-kod\zajecia\obj\Debug\net8.0-windows\zajecia.csproj.CoreCompileInputs.cache
+D:\!MOJE projekty na GITHUB\kulki - animacja\animacja-kod\zajecia\obj\Debug\net8.0-windows\zajecia.dll
+D:\!MOJE projekty na GITHUB\kulki - animacja\animacja-kod\zajecia\obj\Debug\net8.0-windows\refint\zajecia.dll
+D:\!MOJE projekty na GITHUB\kulki - animacja\animacja-kod\zajecia\obj\Debug\net8.0-windows\zajecia.pdb
+D:\!MOJE projekty na GITHUB\kulki - animacja\animacja-kod\zajecia\obj\Debug\net8.0-windows\zajecia.genruntimeconfig.cache
+D:\!MOJE projekty na GITHUB\kulki - animacja\animacja-kod\zajecia\obj\Debug\net8.0-windows\ref\zajecia.dll

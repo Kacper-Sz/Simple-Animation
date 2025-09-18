@@ -1,0 +1,210 @@
+Kulka
+predkosc x# 4
+predkosc vy# -4
+kolor# Color [A=255, R=181, G=67, B=5]
+polozenie x# 152
+polozenie y# 190
+rozmiar# 25
+szerokosc# 594
+wysokosc# 444
+End
+Kulka
+predkosc x# -7
+predkosc vy# 7
+kolor# Color [A=255, R=223, G=46, B=190]
+polozenie x# 408
+polozenie y# 336
+rozmiar# 18
+szerokosc# 594
+wysokosc# 444
+End
+Kulka
+predkosc x# -8
+predkosc vy# -4
+kolor# Color [A=255, R=91, G=79, B=28]
+polozenie x# 473
+polozenie y# 62
+rozmiar# 25
+szerokosc# 594
+wysokosc# 444
+End
+Kulka
+predkosc x# -3
+predkosc vy# 9
+kolor# Color [A=255, R=143, G=18, B=153]
+polozenie x# 51
+polozenie y# 54
+rozmiar# 30
+szerokosc# 594
+wysokosc# 444
+End
+Kulka
+predkosc x# 6
+predkosc vy# 8
+kolor# Color [A=255, R=221, G=153, B=147]
+polozenie x# 42
+polozenie y# 176
+rozmiar# 22
+szerokosc# 594
+wysokosc# 444
+End
+Kulka
+predkosc x# 5
+predkosc vy# -8
+kolor# Color [A=255, R=0, G=109, B=183]
+polozenie x# 200
+polozenie y# 356
+rozmiar# 32
+szerokosc# 594
+wysokosc# 444
+End
+Kulka
+predkosc x# -9
+predkosc vy# 4
+kolor# Color [A=255, R=62, G=62, B=61]
+polozenie x# 417
+polozenie y# 308
+rozmiar# 15
+szerokosc# 594
+wysokosc# 444
+End
+Kulka
+predkosc x# -3
+predkosc vy# -5
+kolor# Color [A=255, R=193, G=184, B=212]
+polozenie x# 250
+polozenie y# 143
+rozmiar# 26
+szerokosc# 594
+wysokosc# 444
+End
+Kulka
+predkosc x# -2
+predkosc vy# -3
+kolor# Color [A=255, R=77, G=31, B=131]
+polozenie x# 346
+polozenie y# 14
+rozmiar# 33
+szerokosc# 594
+wysokosc# 444
+End
+Kulka
+predkosc x# -3
+predkosc vy# -2
+kolor# Color [A=255, R=100, G=212, B=44]
+polozenie x# 165
+polozenie y# 19
+rozmiar# 29
+szerokosc# 594
+wysokosc# 444
+End
+Trojkat
+predkosc x# 2
+predkosc vy# 2
+kolor# Color [A=255, R=66, G=36, B=69]
+polozenie x# 508
+polozenie y# 6
+rozmiar# 37
+grubosc lini# 1
+szerokosc# 594
+wysokosc# 444
+End
+Trojkat
+predkosc x# 5
+predkosc vy# -7
+kolor# Color [A=255, R=253, G=165, B=122]
+polozenie x# 443
+polozenie y# 14
+rozmiar# 38
+grubosc lini# 3
+szerokosc# 594
+wysokosc# 444
+End
+Trojkat
+predkosc x# 8
+predkosc vy# 10
+kolor# Color [A=255, R=228, G=212, B=78]
+polozenie x# 528
+polozenie y# 210
+rozmiar# 13
+grubosc lini# 3
+szerokosc# 594
+wysokosc# 444
+End
+Trojkat
+predkosc x# 1
+predkosc vy# -3
+kolor# Color [A=255, R=172, G=27, B=154]
+polozenie x# 426
+polozenie y# 59
+rozmiar# 12
+grubosc lini# 3
+szerokosc# 594
+wysokosc# 444
+End
+Trojkat
+predkosc x# 3
+predkosc vy# 5
+kolor# Color [A=255, R=162, G=153, B=246]
+polozenie x# 416
+polozenie y# 417
+rozmiar# 21
+grubosc lini# 2
+szerokosc# 594
+wysokosc# 444
+End
+Trojkat
+predkosc x# -4
+predkosc vy# 4
+kolor# Color [A=255, R=101, G=181, B=22]
+polozenie x# 96
+polozenie y# 224
+rozmiar# 33
+grubosc lini# 2
+szerokosc# 594
+wysokosc# 444
+End
+Trojkat
+predkosc x# -6
+predkosc vy# -3
+kolor# Color [A=255, R=137, G=68, B=17]
+polozenie x# 389
+polozenie y# 104
+rozmiar# 37
+grubosc lini# 3
+szerokosc# 594
+wysokosc# 444
+End
+Trojkat
+predkosc x# -4
+predkosc vy# 6
+kolor# Color [A=255, R=66, G=184, B=144]
+polozenie x# 315
+polozenie y# 252
+rozmiar# 15
+grubosc lini# 4
+szerokosc# 594
+wysokosc# 444
+End
+Trojkat
+predkosc x# 3
+predkosc vy# 1
+kolor# Color [A=255, R=100, G=145, B=58]
+polozenie x# 537
+polozenie y# 323
+rozmiar# 10
+grubosc lini# 2
+szerokosc# 594
+wysokosc# 444
+End
+Trojkat
+predkosc x# -4
+predkosc vy# -8
+kolor# Color [A=255, R=188, G=221, B=120]
+polozenie x# 131
+polozenie y# 150
+rozmiar# 14
+grubosc lini# 4
+szerokosc# 594
+wysokosc# 444
+End
